@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Allow the Settings entry when Google's service publishes it. -->
+    <feature name="org.resurrectedremix.feature.PIXEL_CLEAR_CALLING" />
+</config>
