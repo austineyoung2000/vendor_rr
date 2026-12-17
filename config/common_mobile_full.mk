@@ -30,6 +30,9 @@ endif
 # Face unlock
 TARGET_FACE_UNLOCK_SUPPORTED ?= $(TARGET_SUPPORTS_64_BIT_APPS)
 ifeq ($(TARGET_FACE_UNLOCK_SUPPORTED),true)
+ifeq ($(TARGET_SUPPORTS_GFU),true)
+$(call inherit-product, vendor/google/faceunlock/config.mk)
+else
 ifeq ($(filter $(LINEAGE_BUILD), \
     cheetah panther lynx \
     husky shiba akita felix tangorpro \
@@ -45,6 +48,7 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/android.hardware.biometrics.face.xml
+endif
 endif
 endif
 
