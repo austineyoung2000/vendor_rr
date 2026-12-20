@@ -83,6 +83,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
 endif
 endif
 
+# Select the Clear Calling policy after product inheritance.
+PRODUCT_PACKAGES += RRClearCallingPolicy
+
 # Lineage-specific broadcast actions whitelist
 PRODUCT_COPY_FILES += \
     vendor/rr/config/permissions/lineage-sysconfig.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/lineage-sysconfig.xml
