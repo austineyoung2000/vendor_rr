@@ -65,3 +65,16 @@ endif
 
 # Clear Voice
 $(call soong_config_set,rr,clear_voice,$(TARGET_USES_OPLUS_CLEARVOICE))
+
+# Select the Settings and framework sources after product resolution. This is
+# derived from the final product identity, never from a device feature flag.
+SOONG_CONFIG_rr += pixel_sources
+override SOONG_CONFIG_rr_pixel_sources := stock
+rr_pe_eligible := false
+ifneq ($(wildcard vendor/pixel-essentials/product.mk),)
+-include vendor/pixel-essentials/pixel-gate.mk
+ifeq ($(origin rr_pe_eligible):$(origin rr_pe_devices):$(rr_pe_eligible),file:file:true)
+override SOONG_CONFIG_rr_pixel_sources := pixel
+endif
+endif
+rr_pe_eligible :=
