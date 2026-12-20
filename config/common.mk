@@ -343,9 +343,10 @@ include $(RR_OWN_KEYS)
 endif
 endif
 
-# Official builds only: the Updater, Report a bug and Stitch
+# Official builds only: the Updater, Report a bug, Stitch and RR Backup
 ifeq ($(LINEAGE_BUILDTYPE),OFFICIAL)
 PRODUCT_PACKAGES += \
+    RRBackup \
     RRBugReport \
     Stitch \
     Updater
