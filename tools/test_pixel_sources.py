@@ -54,15 +54,4 @@ all:
         check(device, extra=force)
     check("lemonadep", "OnePlus", extra=force + ["rr_pe_eligible=true"])
     check("lemonadep", extra=force + ["rr_pe_devices=lemonadep"])
-    nx_flag = ["TARGET_ENABLE_RR_PIXEL_NX809J_EXPERIMENTAL=true", "TARGET_BOARD_PLATFORM=canoe"]
-    check("NX809J", "nubia", product="lineage_NX809J", expected="pixel", extra=nx_flag)
-    check("NX809J", "nubia", product="lineage_NX809J", extra=["TARGET_BOARD_PLATFORM=canoe"])
-    check("NX809J", "nubia", product="lineage_NX809J", extra=["TARGET_ENABLE_RR_PIXEL_NX809J_EXPERIMENTAL=true"])
-    check("canoe", "nubia", product="lineage_NX809J", extra=nx_flag)
-    check("NX809J", "Google", product="lineage_NX809J", extra=nx_flag)
-    check("NX809J", "nubia", product="rr_NX809J", extra=nx_flag)
-    check("other", "nubia", product="lineage_NX809J",
-          extra=nx_flag + ["rr_pe_nx809j_experimental=true"])
-    for device in devices:
-        check(device, expected="pixel", extra=nx_flag)
-    print(f"Passed {7 * len(devices) + 17} source selection cases with {len(flags)} feature flags.")
+    print(f"Passed {6 * len(devices) + 10} source selection cases with {len(flags)} feature flags.")

@@ -2,7 +2,9 @@
 $(call inherit-product-if-exists, vendor/extra/product.mk)
 
 # Pixel Essentials checks the final RR product, device and manufacturer.
+ifneq ($(TARGET_PRODUCT),lineage_NX809J)
 $(call inherit-product-if-exists, vendor/pixel-essentials/product.mk)
+endif
 
 # Exclude repos from bp scanning
 PRODUCT_SOURCE_ROOT_DIRS += -kernel/platform
