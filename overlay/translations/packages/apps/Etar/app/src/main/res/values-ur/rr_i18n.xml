@@ -3,7 +3,6 @@
     <string-array name="reminder_methods_labels">
         <item>"اطلاع"</item>
         <item>"ای میل"</item>
-        <item>SMS</item>
         <item>"الارم"</item>
     </string-array>
     <string-array name="response_labels1">

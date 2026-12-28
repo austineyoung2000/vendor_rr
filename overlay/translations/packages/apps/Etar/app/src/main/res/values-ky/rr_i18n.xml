@@ -3,7 +3,6 @@
     <string-array name="reminder_methods_labels">
         <item>"Эскертме"</item>
         <item>"Электрондук почта"</item>
-        <item>SMS</item>
         <item>"Ойготкуч"</item>
     </string-array>
     <string-array name="availability">

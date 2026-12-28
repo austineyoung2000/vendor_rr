@@ -3,7 +3,6 @@
     <string-array name="reminder_methods_labels">
         <item>"Известување"</item>
         <item>"Е-пошта"</item>
-        <item>SMS</item>
         <item>"Аларм"</item>
     </string-array>
     <string-array name="availability">

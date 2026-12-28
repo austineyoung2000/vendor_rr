@@ -3,7 +3,6 @@
     <string-array name="reminder_methods_labels">
         <item>"ବିଜ୍ଞପ୍ତି"</item>
         <item>"ଇମେଲ"</item>
-        <item>SMS</item>
         <item>"ଆଲାରାମ"</item>
     </string-array>
     <string-array name="availability">

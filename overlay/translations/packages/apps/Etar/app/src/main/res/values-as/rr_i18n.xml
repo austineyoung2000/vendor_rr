@@ -3,7 +3,6 @@
     <string-array name="reminder_methods_labels">
         <item>"জাননী"</item>
         <item>"ইমেইল"</item>
-        <item>"এছএমএছ"</item>
         <item>"এলাৰ্ম"</item>
     </string-array>
     <string-array name="availability">
