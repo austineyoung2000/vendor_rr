@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ነባሪ"</item>
-        <item>ሴልሺየስ</item>
-        <item>ፋራናይት</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ነባሪ"</item>
-        <item>እሑድ</item>
-        <item>ሰኞ</item>
-        <item>ማክሰኞ</item>
-        <item>ረቡዕ</item>
-        <item>ሐሙስ</item>
-        <item>ዓርብ</item>
-        <item>ቅዳሜ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ነባሪ"</item>
-        <item>ሜትሪክ</item>
-        <item>የአሜሪካ ስርዓት</item>
-        <item>የዩናይትድ ኪንግደም ስርዓት</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"አልተገለጸም"</item>
-        <item>"ገለልተኛ"</item>
-        <item>"እንስት"</item>
-        <item>"ተባዕታይ"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>ፈረንሳይኛ</item>
-        <item>ስፓኒሽ</item>
-        <item>ጣሊያንኛ</item>
-        <item>ጀርመንኛ</item>
-    </string-array>
     <string name="keyboard_extras_title">ተጨማሪዎች</string>
     <string name="advanced_keyboard_settings_title">"የላቁ ቅንብሮች"</string>
     <string name="adb_enable_root">የስር ማረም</string>

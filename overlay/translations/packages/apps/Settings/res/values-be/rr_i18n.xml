@@ -8,39 +8,6 @@
         <item>5 Мбіт/с</item>
         <item>15 Мбіт/с</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"стандартны"</item>
-        <item>Цэльсій</item>
-        <item>Фарэнгейт</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"стандартны"</item>
-        <item>Нд</item>
-        <item>Пн</item>
-        <item>Аў</item>
-        <item>Ср</item>
-        <item>Чц</item>
-        <item>Пт</item>
-        <item>Сб</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"стандартны"</item>
-        <item>Метрычная</item>
-        <item>Амерыканская</item>
-        <item>Брытанская</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Не ўказаны"</item>
-        <item>"Нейтральныя"</item>
-        <item>"Жаночы"</item>
-        <item>"Мужчынскі"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>фр</item>
-        <item>ісп</item>
-        <item>іт</item>
-        <item>ням</item>
-    </string-array>
     <string name="advanced_keyboard_settings_title">"Пашыраныя налады"</string>
     <string name="adb_enable_summary_root">Дазволіць запуск адладкі Android з правамі root</string>
     <string name="backup_transport_title">Выберыце пастаўшчыка рэзервовага капіявання</string>

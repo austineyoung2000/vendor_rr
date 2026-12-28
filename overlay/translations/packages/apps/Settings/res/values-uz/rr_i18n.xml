@@ -8,39 +8,6 @@
         <item>5 Mbit/s</item>
         <item>15 Mbit/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"birlamchi"</item>
-        <item>Selsiy</item>
-        <item>Farengeyt</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"birlamchi"</item>
-        <item>Yak</item>
-        <item>Dush</item>
-        <item>Sesh</item>
-        <item>Chor</item>
-        <item>Pay</item>
-        <item>Juma</item>
-        <item>Shan</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"birlamchi"</item>
-        <item>Metrik</item>
-        <item>AQSh tizimi</item>
-        <item>Britaniya tizimi</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Koʻrsatilmagan"</item>
-        <item>"Oʻrtacha"</item>
-        <item>"Ayollar uchun"</item>
-        <item>"Erkaklar uchun"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Qo‘shimchalar</string>
     <string name="advanced_keyboard_settings_title">"Kengaytirilgan sozlamalar"</string>
     <string name="adb_enable_root">Root huquqli nosozliklarni tuzatish</string>

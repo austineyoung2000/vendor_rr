@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ডিফ’ল্ট"</item>
-        <item>ছেলছিয়াছ</item>
-        <item>ফাৰেণহাইট</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ডিফ’ল্ট"</item>
-        <item>ৰবি</item>
-        <item>সোম</item>
-        <item>মংগল</item>
-        <item>বুধ</item>
-        <item>বৃহ</item>
-        <item>শুক্ৰ</item>
-        <item>শনি</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ডিফ’ল্ট"</item>
-        <item>মেট্ৰিক</item>
-        <item>ইউএছ ছিষ্টেম</item>
-        <item>ইউকে ছিষ্টেম</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"নিৰ্দিষ্ট কৰা হোৱা নাই"</item>
-        <item>"নিৰপেক্ষ"</item>
-        <item>"নাৰী-বিষয়ক"</item>
-        <item>"পুৰুষ-বিষয়ক"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">অতিৰিক্তবোৰ</string>
     <string name="advanced_keyboard_settings_title">"উচ্চখাপৰ ছেটিং"</string>
     <string name="adb_enable_root">ৰুট কৰা ডিবাগিং</string>

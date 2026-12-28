@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ഡിഫോൾട്ട്"</item>
-        <item>സെൽഷ്യസ്</item>
-        <item>ഫാരൻഹൈറ്റ്</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ഡിഫോൾട്ട്"</item>
-        <item>ഞായർ</item>
-        <item>തിങ്കൾ</item>
-        <item>ചൊവ്വ</item>
-        <item>ബുധൻ</item>
-        <item>വ്യാഴം</item>
-        <item>വെള്ളി</item>
-        <item>ശനി</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ഡിഫോൾട്ട്"</item>
-        <item>മെട്രിക്</item>
-        <item>യുഎസ് സിസ്റ്റം</item>
-        <item>യുകെ സിസ്റ്റം</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"വ്യക്തമാക്കിയിട്ടില്ലാത്തവ"</item>
-        <item>"ന്യൂട്രൽ"</item>
-        <item>"സ്ത്രീലിംഗം"</item>
-        <item>"പുല്ലിംഗം"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">എക്സ്ട്രാസ്</string>
     <string name="advanced_keyboard_settings_title">"വിപുലമായ ക്രമീകരണം"</string>
     <string name="adb_enable_root">റൂട്ടഡ് ഡീബഗ്ഗിംഗ്</string>

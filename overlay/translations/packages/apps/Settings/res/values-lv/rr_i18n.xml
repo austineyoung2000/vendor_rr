@@ -8,39 +8,6 @@
         <item>5 Mb/s</item>
         <item>15 Mb/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"noklusējuma"</item>
-        <item>Celsija grādi</item>
-        <item>Fārenheita grādi</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"noklusējuma"</item>
-        <item>Sv</item>
-        <item>Pr</item>
-        <item>Ot</item>
-        <item>Tr</item>
-        <item>Ce</item>
-        <item>Pk</item>
-        <item>Se</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"noklusējuma"</item>
-        <item>Metriskā</item>
-        <item>ASV sistēma</item>
-        <item>Lielbritānijas sistēma</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nav norādīta"</item>
-        <item>"Neitrāli"</item>
-        <item>"Sieviešu dzimte"</item>
-        <item>"Vīriešu dzimte"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>Fr</item>
-        <item>Es</item>
-        <item>It</item>
-        <item>Vācu</item>
-    </string-array>
     <string name="keyboard_extras_title">Papildu</string>
     <string name="advanced_keyboard_settings_title">"Papildu iestatījumi"</string>
     <string name="adb_enable_root">Root atkļūdošana</string>

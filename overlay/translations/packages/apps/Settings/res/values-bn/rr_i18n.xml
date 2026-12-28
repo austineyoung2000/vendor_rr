@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ডিফল্ট"</item>
-        <item>সেলসিয়াস</item>
-        <item>ফারেনহাইট</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ডিফল্ট"</item>
-        <item>রবি</item>
-        <item>সোম</item>
-        <item>মঙ্গল</item>
-        <item>বুধ</item>
-        <item>বৃহ</item>
-        <item>শুক্র</item>
-        <item>শনি</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ডিফল্ট"</item>
-        <item>মেট্রিক</item>
-        <item>US পদ্ধতি</item>
-        <item>UK পদ্ধতি</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"নির্দিষ্টভাবে উল্লেখ করা নেই"</item>
-        <item>"নিরপেক্ষ"</item>
-        <item>"স্ত্রী"</item>
-        <item>"পুং"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>ফরাসি</item>
-        <item>স্প্যানিশ</item>
-        <item>ইতালীয়</item>
-        <item>জার্মান</item>
-    </string-array>
     <string name="backup_transport_setting_label">ব্যাক-আপ প্রদানকারী পরিবর্তন করুন</string>
     <string name="backup_transport_title">ব্যাক-আপ প্রদানকারী বেছে নিন</string>
     <string name="show_dev_countdown_cm">{count, plural, =1 {ডেভেলপার সেটিংস চালু করতে আপনি আর # ধাপ দূরে।} other {ডেভেলপার সেটিংস চালু করতে আপনি আর # ধাপ দূরে।} }</string>

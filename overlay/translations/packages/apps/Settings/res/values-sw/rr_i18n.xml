@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"chaguomsingi"</item>
-        <item>selsiasi</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"chaguomsingi"</item>
-        <item>Jua</item>
-        <item>Jtt</item>
-        <item>Jnn</item>
-        <item>Jtn</item>
-        <item>Alh</item>
-        <item>Ijm</item>
-        <item>Jmo</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"chaguomsingi"</item>
-        <item>metric</item>
-        <item>mfumo wa US</item>
-        <item>mfumo wa UK</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Haijabainishwa"</item>
-        <item>"Wastani"</item>
-        <item>"Jinsia ya kike"</item>
-        <item>"Jinsia ya kiume"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Ziada</string>
     <string name="advanced_keyboard_settings_title">"Mipangilio ya kina"</string>
     <string name="adb_enable_root">Utatuzi wa mizizi</string>

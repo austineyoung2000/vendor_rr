@@ -8,39 +8,6 @@
         <item>5 Mbps</item>
         <item>15 Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ค่าเริ่มต้น"</item>
-        <item>เซลเซียส</item>
-        <item>ฟาเรนไฮต์</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ค่าเริ่มต้น"</item>
-        <item>อา</item>
-        <item>จ</item>
-        <item>อ</item>
-        <item>พ</item>
-        <item>พฤ</item>
-        <item>ศ</item>
-        <item>ส</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ค่าเริ่มต้น"</item>
-        <item>เมตริก</item>
-        <item>ระบบ US</item>
-        <item>ระบบ UK</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"ไม่ได้ระบุ"</item>
-        <item>"กลางๆ"</item>
-        <item>"เพศหญิง"</item>
-        <item>"เพศชาย"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>ฝรั่งเศส</item>
-        <item>สเปน</item>
-        <item>อิตาลี</item>
-        <item>เยอรมัน</item>
-    </string-array>
     <string name="backup_transport_setting_label">เปลี่ยนผู้ให้บริการสำรองข้อมูล</string>
     <string name="backup_transport_title">เลือกผู้ให้บริการสำรองข้อมูล</string>
     <string name="show_dev_countdown_cm">{count, plural, other {อีก # ขั้นตอนจะเปิดใช้การตั้งค่านักพัฒนาได้}}</string>

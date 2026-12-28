@@ -8,39 +8,6 @@
         <item>5 Mbps</item>
         <item>15 Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"predeterminadas"</item>
-        <item>Celsius</item>
-        <item>Fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"predeterminadas"</item>
-        <item>dom</item>
-        <item>lun</item>
-        <item>mar</item>
-        <item>mér</item>
-        <item>xov</item>
-        <item>ven</item>
-        <item>sáb</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"predeterminadas"</item>
-        <item>Métrico</item>
-        <item>Sistema EUA</item>
-        <item>Sistema RU</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Sen especificar"</item>
-        <item>Neutro</item>
-        <item>"Feminino"</item>
-        <item>"Masculino"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="show_dev_countdown_cm">{count, plural, =1 {Agora estás a # paso de activar a configuración de desenvolvemento.} other {Agora estás a # pasos de activar a configuración de desenvolvemento.} }</string>
     <string name="high_touch_polling_rate_title">Taxa alta de sondaxe táctil</string>
     <string name="high_touch_polling_rate_summary">Aumentar a taxa de sondaxe da pantalla táctil</string>

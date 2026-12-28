@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ຄ່າເລີ່ມຕົ້ນ"</item>
-        <item>ເຊວຊຽສ</item>
-        <item>ຟາເຣນໄຮ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ຄ່າເລີ່ມຕົ້ນ"</item>
-        <item>ອາທິດ</item>
-        <item>ຈັນ</item>
-        <item>ອັງຄານ</item>
-        <item>ພຸດ</item>
-        <item>ພະຫັດ</item>
-        <item>ສຸກ</item>
-        <item>ເສົາ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ຄ່າເລີ່ມຕົ້ນ"</item>
-        <item>ເມຕຣິກ</item>
-        <item>ລະບົບ US</item>
-        <item>ລະບົບ UK</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"ບໍ່ໄດ້ລະບຸ"</item>
-        <item>"ເສີຍໆ"</item>
-        <item>"ເພດຍິງ"</item>
-        <item>"ເພດຊາຍ"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">ຕົວເລືອກເພີ່ມເຕີມ</string>
     <string name="advanced_keyboard_settings_title">"ການຕັ້ງຄ່າຂັ້ນສູງ"</string>
     <string name="adb_enable_root">ການດີບັກແບບ Rooted</string>

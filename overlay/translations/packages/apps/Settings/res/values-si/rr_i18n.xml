@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"පෙරනිමි"</item>
-        <item>සෙල්සියස්</item>
-        <item>ෆැරන්හයිට්</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"පෙරනිමි"</item>
-        <item>ඉරිදා</item>
-        <item>සඳුදා</item>
-        <item>අඟහරුවාදා</item>
-        <item>බදාදා</item>
-        <item>බ්‍රහස්පතින්දා</item>
-        <item>සිකුරාදා</item>
-        <item>සෙනසුරාදා</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"පෙරනිමි"</item>
-        <item>මෙට්‍රික්</item>
-        <item>ඇමරිකානු පද්ධතිය</item>
-        <item>එක්සත් රාජධානි පද්ධතිය</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"විශේෂයෙන් සඳහන් නොකළ"</item>
-        <item>"මධ්‍යස්ථ"</item>
-        <item>"ස්ත්‍රී"</item>
-        <item>"පුරුෂ"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">අමතර</string>
     <string name="advanced_keyboard_settings_title">"උසස් සැකසුම්"</string>
     <string name="adb_enable_root">මූල අයිතිය ඇති දෝෂ නිරාකරණය</string>

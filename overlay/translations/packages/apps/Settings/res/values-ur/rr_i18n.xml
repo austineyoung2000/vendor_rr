@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ڈیفالٹ"</item>
-        <item>سیلسیس</item>
-        <item>فارن ہائیٹ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ڈیفالٹ"</item>
-        <item>اتوار</item>
-        <item>پیر</item>
-        <item>منگل</item>
-        <item>بدھ</item>
-        <item>جمعرات</item>
-        <item>جمعہ</item>
-        <item>ہفتہ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ڈیفالٹ"</item>
-        <item>میٹرک</item>
-        <item>امریکی نظام</item>
-        <item>برطانوی نظام</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"متعین نہیں ہے"</item>
-        <item>"نیوٹرل"</item>
-        <item>"مؤنث"</item>
-        <item>"مذکر"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>فرانسیسی</item>
-        <item>ہسپانوی</item>
-        <item>اطالوی</item>
-        <item>جرمن</item>
-    </string-array>
     <string name="keyboard_extras_title">ایکسٹراز</string>
     <string name="advanced_keyboard_settings_title">"جدید ترین ترتیبات"</string>
     <string name="adb_enable_root">روٹڈ ڈی بگنگ</string>

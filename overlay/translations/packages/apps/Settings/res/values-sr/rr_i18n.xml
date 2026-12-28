@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"подразумевано"</item>
-        <item>целзијус</item>
-        <item>фаренхајт</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"подразумевано"</item>
-        <item>нед</item>
-        <item>пон</item>
-        <item>уто</item>
-        <item>сре</item>
-        <item>чет</item>
-        <item>пет</item>
-        <item>суб</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"подразумевано"</item>
-        <item>метрички</item>
-        <item>амерички систем</item>
-        <item>британски систем</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Није наведено"</item>
-        <item>"Неутрално"</item>
-        <item>"Женски род"</item>
-        <item>"Мушки род"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Додатно</string>
     <string name="advanced_keyboard_settings_title">"Напредна подешавања"</string>
     <string name="backup_transport_setting_label">Промени добављача резервне копије</string>

@@ -8,39 +8,6 @@
         <item>5 ميجابت/ث</item>
         <item>15 ميجابت/ث</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"المظهر التلقائي"</item>
-        <item>مئوية</item>
-        <item>فهرنهايت</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"المظهر التلقائي"</item>
-        <item>الأحد</item>
-        <item>الاثنين</item>
-        <item>الثلاثاء</item>
-        <item>الأربعاء</item>
-        <item>الخميس</item>
-        <item>الجمعة</item>
-        <item>السبت</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"المظهر التلقائي"</item>
-        <item>متري</item>
-        <item>نظام أمريكي</item>
-        <item>نظام بريطاني</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"صيغة مخاطبة غير محدَّدة"</item>
-        <item>"صيغة مخاطبة محايدة"</item>
-        <item>"صيغة مخاطبة مؤنثة"</item>
-        <item>"صيغة مخاطبة مذكّرة"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="show_dev_countdown_cm">{count, plural, =1 {أنت الآن على بُعد خطوة واحدة من تفعيل إعدادات المطوّر.} two {أنت الآن على بُعد خطوتين من تفعيل إعدادات المطوّر.} few {أنت الآن على بُعد # خطوات من تفعيل إعدادات المطوّر.} many {أنت الآن على بُعد # خطوة من تفعيل إعدادات المطوّر.} other {أنت الآن على بُعد # خطوة من تفعيل إعدادات المطوّر.} }</string>
     <string name="high_touch_polling_rate_title">معدل استطلاع اللمس المرتفع</string>
     <string name="high_touch_polling_rate_summary">زيادة معدل استطلاع شاشة اللمس</string>

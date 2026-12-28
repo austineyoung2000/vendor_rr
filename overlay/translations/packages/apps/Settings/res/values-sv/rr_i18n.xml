@@ -8,39 +8,6 @@
         <item>5 Mbit/s</item>
         <item>15 Mbit/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"standard"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"standard"</item>
-        <item>sön</item>
-        <item>mån</item>
-        <item>tis</item>
-        <item>ons</item>
-        <item>tors</item>
-        <item>fre</item>
-        <item>lör</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"standard"</item>
-        <item>metrisk</item>
-        <item>USA-system</item>
-        <item>Storbritannien-system</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Inte angivet"</item>
-        <item>Neutral</item>
-        <item>"Femin­informer"</item>
-        <item>"Maskulinformer"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="show_dev_countdown_cm">{count, plural, =1 {Du är nu # steg från att aktivera utvecklarinställningarna.} other {Du är nu # steg från att aktivera utvecklarinställningarna.} }</string>
     <string name="status_bar_double_tap_to_sleep_summary">Dubbeltryck på statusfältet eller låsskärmen för att stänga av skärmen</string>
     <string name="high_touch_polling_rate_title">Hög pekavsökningsfrekvens</string>

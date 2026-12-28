@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"podrazumevano"</item>
-        <item>celzijus</item>
-        <item>farenhajt</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"podrazumevano"</item>
-        <item>ned</item>
-        <item>pon</item>
-        <item>uto</item>
-        <item>sre</item>
-        <item>čet</item>
-        <item>pet</item>
-        <item>sub</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"podrazumevano"</item>
-        <item>metrički</item>
-        <item>američki sistem</item>
-        <item>britanski sistem</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nije navedeno"</item>
-        <item>"Neutralno"</item>
-        <item>"Ženski rod"</item>
-        <item>"Muški rod"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="advanced_keyboard_settings_title">"Napredna podešavanja"</string>
     <string name="backup_transport_setting_label">Promeni dobavljača rezervne kopije</string>
     <string name="backup_transport_title">Izaberite dobavljača rezervne kopije</string>

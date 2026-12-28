@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"លំនាំដើម"</item>
-        <item>សេលស៊ីស</item>
-        <item>ហ្វារេនហៃ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"លំនាំដើម"</item>
-        <item>ថ្ងៃអាទិត្យ</item>
-        <item>ច័ន្ទ</item>
-        <item>អង្គារ</item>
-        <item>ពុធ</item>
-        <item>ព្រហស្បតិ៍</item>
-        <item>សុក្រ</item>
-        <item>ថ្ងៃសៅរ៍</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"លំនាំដើម"</item>
-        <item>មេទ្រិក</item>
-        <item>ussystem</item>
-        <item>ប្រព័ន្ធអង់គ្លេស</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"មិនបានបញ្ជាក់"</item>
-        <item>"ធម្មតា"</item>
-        <item>"ស្រី"</item>
-        <item>"ប្រុស"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>អេស្ប៉ាញ</item>
-        <item>អ៊ីតាលី</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">ផ្សេងៗ</string>
     <string name="advanced_keyboard_settings_title">"ការ​កំណត់​កម្រិត​ខ្ពស់"</string>
     <string name="adb_enable_root">ការ debug ដែល root</string>

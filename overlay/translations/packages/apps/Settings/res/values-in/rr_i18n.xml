@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>default</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>default</item>
-        <item>Min</item>
-        <item>Sen</item>
-        <item>Sel</item>
-        <item>Rab</item>
-        <item>Kam</item>
-        <item>Jum</item>
-        <item>Sab</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>default</item>
-        <item>metrik</item>
-        <item>sistem AS</item>
-        <item>sistem Inggris</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Tidak ditentukan"</item>
-        <item>"Netral"</item>
-        <item>"Feminin"</item>
-        <item>"Maskulin"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="adb_enable_root">Debugging root</string>
     <string name="adb_enable_summary_root">Izinkan debugging Android berjalan sebagai root</string>
     <string name="high_touch_polling_rate_title">Tingkat polling sentuh tinggi</string>

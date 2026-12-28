@@ -8,39 +8,6 @@
         <item>5 Mbps</item>
         <item>15 Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"standard"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"standard"</item>
-        <item>søn</item>
-        <item>man</item>
-        <item>tir</item>
-        <item>ons</item>
-        <item>tor</item>
-        <item>fre</item>
-        <item>lør</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"standard"</item>
-        <item>metrisk</item>
-        <item>US-system</item>
-        <item>UK-system</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Ikke angitt"</item>
-        <item>"Nøytral"</item>
-        <item>"Hunkjønn"</item>
-        <item>"Hankjønn"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Ekstra</string>
     <string name="advanced_keyboard_settings_title">"Avanserte innstillinger"</string>
     <string name="adb_enable_root">Rotfestet feilsøking</string>

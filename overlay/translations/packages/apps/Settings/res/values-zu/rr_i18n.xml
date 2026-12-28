@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"kuyazenzakalela"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"kuyazenzakalela"</item>
-        <item>isonto</item>
-        <item>msombuluko</item>
-        <item>lwesibili</item>
-        <item>lwesithathu</item>
-        <item>lwesine</item>
-        <item>lwesihlanu</item>
-        <item>mgqibelo</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"kuyazenzakalela"</item>
-        <item>metric</item>
-        <item>ussystem</item>
-        <item>uksystem</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Akucacisiwe"</item>
-        <item>"Maphakathi nendawo"</item>
-        <item>"Okwabesifazane"</item>
-        <item>"Okwabesilisa"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Okwengeziwe</string>
     <string name="advanced_keyboard_settings_title">"Izilungiselelo ezithuthukisiwe"</string>
     <string name="adb_enable_root">Ukulungisa iphutha lomsizi wengcuphe</string>

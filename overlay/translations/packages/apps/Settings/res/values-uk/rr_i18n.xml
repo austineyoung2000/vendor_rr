@@ -8,39 +8,6 @@
         <item>5 Мбіт/с</item>
         <item>15 Мбіт/с</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"за умовчанням"</item>
-        <item>Цельсій</item>
-        <item>Фаренгейт</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"за умовчанням"</item>
-        <item>нд</item>
-        <item>пн</item>
-        <item>вт</item>
-        <item>ср</item>
-        <item>чт</item>
-        <item>пт</item>
-        <item>сб</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"за умовчанням"</item>
-        <item>метрична</item>
-        <item>система США</item>
-        <item>британська система</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Не вказано"</item>
-        <item>"Нейтральна"</item>
-        <item>"Жіночий рід"</item>
-        <item>"Чоловічий рід"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>фр</item>
-        <item>ісп</item>
-        <item>іт</item>
-        <item>нім</item>
-    </string-array>
     <string name="keyboard_extras_title">Додатково</string>
     <string name="advanced_keyboard_settings_title">"Розширені налаштування"</string>
     <string name="berry_black_theme_title">Чорний</string>

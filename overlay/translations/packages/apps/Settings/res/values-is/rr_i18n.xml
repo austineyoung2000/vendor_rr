@@ -8,39 +8,6 @@
         <item>5 Mb/s</item>
         <item>15 Mb/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"sjálfgefið"</item>
-        <item>selsíus</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"sjálfgefið"</item>
-        <item>sun</item>
-        <item>mán</item>
-        <item>þri</item>
-        <item>mið</item>
-        <item>fim</item>
-        <item>fös</item>
-        <item>lau</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"sjálfgefið"</item>
-        <item>metrakerfi</item>
-        <item>bandarískt kerfi</item>
-        <item>breskt kerfi</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Ekki gefið upp"</item>
-        <item>"Hlutlaust"</item>
-        <item>"Kvenkyn"</item>
-        <item>"Karlkyn"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="tethering_allow_vpn_upstreams_title">Nota VPN fyrir tengd tæki</string>
     <string name="tethering_allow_vpn_upstreams_summary">Þegar þetta tæki notar VPN nota öll tæki sem tengjast heitum reit sama VPN</string>
     <string name="battery_technology">Tækni</string>

@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</item>
-        <item>ਸੈਲਸੀਅਸ</item>
-        <item>ਫਾਰਨਹਾਈਟ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</item>
-        <item>ਐਤ</item>
-        <item>ਸੋਮ</item>
-        <item>ਮੰਗਲ</item>
-        <item>ਬੁਧ</item>
-        <item>ਵੀਰ</item>
-        <item>ਸ਼ੁੱਕਰ</item>
-        <item>ਸ਼ਨੀ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</item>
-        <item>ਮੈਟ੍ਰਿਕ</item>
-        <item>US ਸਿਸਟਮ</item>
-        <item>UK ਸਿਸਟਮ</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"ਨਿਰਧਾਰਿਤ ਨਹੀਂ"</item>
-        <item>"ਨਿਰਪੱਖ"</item>
-        <item>"ਇਸਤਰੀ-ਲਿੰਗ"</item>
-        <item>"ਪੁਲਿੰਗ"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">ਵਾਧੂ</string>
     <string name="advanced_keyboard_settings_title">"ਅਡਵਾਂਸ ਸੈਟਿੰਗਾਂ"</string>
     <string name="adb_enable_root">ਰੂਟ ਡੀਬੱਗਿੰਗ</string>

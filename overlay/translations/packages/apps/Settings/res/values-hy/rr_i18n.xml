@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"կանխադրված"</item>
-        <item>ծելսիուս</item>
-        <item>ֆարենհայթ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"կանխադրված"</item>
-        <item>կիր</item>
-        <item>երկ</item>
-        <item>երք</item>
-        <item>չրք</item>
-        <item>հնգ</item>
-        <item>ուրբ</item>
-        <item>շբթ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"կանխադրված"</item>
-        <item>մետրային</item>
-        <item>ամերիկյան</item>
-        <item>բրիտանական</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Նշված չէ"</item>
-        <item>"Չեզոք"</item>
-        <item>"Իգական"</item>
-        <item>"Արական"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>ֆր</item>
-        <item>իս</item>
-        <item>իտ</item>
-        <item>գեր</item>
-    </string-array>
     <string name="keyboard_extras_title">Լրացուցիչ</string>
     <string name="advanced_keyboard_settings_title">"Ընդլայնված կարգավորումներ"</string>
     <string name="adb_enable_root">Արմատային վրիպազերծում</string>

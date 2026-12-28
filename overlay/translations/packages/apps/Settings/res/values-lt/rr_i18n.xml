@@ -8,39 +8,6 @@
         <item>5 Mb/s</item>
         <item>15 Mb/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"numatytosios"</item>
-        <item>Celsijaus</item>
-        <item>Farenheito</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"numatytosios"</item>
-        <item>Sek</item>
-        <item>Pir</item>
-        <item>Ant</item>
-        <item>Tre</item>
-        <item>Ket</item>
-        <item>Pen</item>
-        <item>Šeš</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"numatytosios"</item>
-        <item>Metrinė</item>
-        <item>JAV sistema</item>
-        <item>JK sistema</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nenurodyta"</item>
-        <item>"Neutralu"</item>
-        <item>"Moteriškoji giminė"</item>
-        <item>"Vyriškoji giminė"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>pr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>vo</item>
-    </string-array>
     <string name="keyboard_extras_title">Papildomi</string>
     <string name="advanced_keyboard_settings_title">"Išplėstiniai nustatymai"</string>
     <string name="adb_enable_root">Derinimas su root teisėmis</string>

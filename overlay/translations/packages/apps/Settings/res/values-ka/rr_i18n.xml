@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ნაგულისხმევი"</item>
-        <item>ცელსიუსი</item>
-        <item>ფარენჰეითი</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ნაგულისხმევი"</item>
-        <item>კვ</item>
-        <item>ორშ</item>
-        <item>სამ</item>
-        <item>ოთხ</item>
-        <item>ხუთ</item>
-        <item>პარ</item>
-        <item>შაბ</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ნაგულისხმევი"</item>
-        <item>მეტრული</item>
-        <item>აშშ სისტემა</item>
-        <item>დიდი ბრიტანეთის სისტემა</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"არ არის მითითებული"</item>
-        <item>"ნეიტრალური"</item>
-        <item>"მდედრობითი"</item>
-        <item>"მამრობითი"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>ფრ</item>
-        <item>ეს</item>
-        <item>იტ</item>
-        <item>დე</item>
-    </string-array>
     <string name="battery_technology">ტექნოლოგია</string>
     <string name="battery_health">"მდგომარეობა"</string>
     <string name="battery_health_good">"კარგი"</string>

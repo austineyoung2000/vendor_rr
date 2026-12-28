@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"lehenetsia"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"lehenetsia"</item>
-        <item>ig</item>
-        <item>al</item>
-        <item>ar</item>
-        <item>az</item>
-        <item>og</item>
-        <item>ol</item>
-        <item>lr</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"lehenetsia"</item>
-        <item>metrikoa</item>
-        <item>ussystem</item>
-        <item>uksystem</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Zehaztugabea"</item>
-        <item>"Neutrala"</item>
-        <item>"Emakumezkoa"</item>
-        <item>"Gizonezkoa"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Gehigarriak</string>
     <string name="advanced_keyboard_settings_title">"Ezarpen aurreratuak"</string>
     <string name="adb_enable_root">Erro-mailako arazketa</string>

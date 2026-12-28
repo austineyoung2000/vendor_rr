@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"zadano"</item>
-        <item>Celzijus</item>
-        <item>Farenhajt</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"zadano"</item>
-        <item>ned</item>
-        <item>pon</item>
-        <item>uto</item>
-        <item>sri</item>
-        <item>čet</item>
-        <item>pet</item>
-        <item>sub</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"zadano"</item>
-        <item>metrički</item>
-        <item>američki</item>
-        <item>britanski</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nije navedeno"</item>
-        <item>"Neutralno"</item>
-        <item>"Ženski rod"</item>
-        <item>"Muški rod"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Dodatno</string>
     <string name="advanced_keyboard_settings_title">"Napredne postavke"</string>
     <string name="adb_enable_root">Otklanjanje grešaka sa root pristupom</string>

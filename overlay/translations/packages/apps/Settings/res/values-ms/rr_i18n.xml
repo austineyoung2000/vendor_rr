@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"lalai"</item>
-        <item>Celsius</item>
-        <item>Fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"lalai"</item>
-        <item>Ahd</item>
-        <item>Isn</item>
-        <item>Sel</item>
-        <item>Rab</item>
-        <item>Kha</item>
-        <item>Jum</item>
-        <item>Sab</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"lalai"</item>
-        <item>Metrik</item>
-        <item>Sistem AS</item>
-        <item>Sistem UK</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Tidak dinyatakan"</item>
-        <item>Neutral</item>
-        <item>"Feminin"</item>
-        <item>"Maskulin"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>Perancis</item>
-        <item>Sepanyol</item>
-        <item>Itali</item>
-        <item>Jerman</item>
-    </string-array>
     <string name="keyboard_extras_title">Tambahan</string>
     <string name="advanced_keyboard_settings_title">"Tetapan terperinci"</string>
     <string name="adb_enable_root">Nyahpepijat berakar</string>

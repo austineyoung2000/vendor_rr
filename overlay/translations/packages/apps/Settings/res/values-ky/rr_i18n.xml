@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"демейки"</item>
-        <item>Цельсий</item>
-        <item>Фаренгейт</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"демейки"</item>
-        <item>Жек.</item>
-        <item>Дүй.</item>
-        <item>Шей.</item>
-        <item>Шар.</item>
-        <item>Бей.</item>
-        <item>Жум.</item>
-        <item>Ишм.</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"демейки"</item>
-        <item>Метрикалык</item>
-        <item>АКШ системасы</item>
-        <item>Улуу Британия системасы</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Көрсөтүлгөн эмес"</item>
-        <item>"Орто"</item>
-        <item>"Аял"</item>
-        <item>"Эркек"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Кошумча</string>
     <string name="advanced_keyboard_settings_title">"Өркүндөтүлгөн жөндөөлөр"</string>
     <string name="adb_enable_root">Root менен мүчүлүштүктөрдү оңдоо</string>

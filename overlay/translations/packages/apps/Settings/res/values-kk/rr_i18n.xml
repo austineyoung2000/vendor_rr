@@ -8,39 +8,6 @@
         <item>5 Мбит/с</item>
         <item>15 Мбит/с</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"әдепкі"</item>
-        <item>Цельсий</item>
-        <item>Фаренгейт</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"әдепкі"</item>
-        <item>Жс</item>
-        <item>Дс</item>
-        <item>Сс</item>
-        <item>Ср</item>
-        <item>Бс</item>
-        <item>Жм</item>
-        <item>Сб</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"әдепкі"</item>
-        <item>Метрлік</item>
-        <item>АҚШ жүйесі</item>
-        <item>Ұлыбритания жүйесі</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Көрсетілмеген"</item>
-        <item>"Белгісіз"</item>
-        <item>"Әйел"</item>
-        <item>"Ер"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>Фр</item>
-        <item>Ис</item>
-        <item>Ит</item>
-        <item>Де</item>
-    </string-array>
     <string name="keyboard_extras_title">Қосымша</string>
     <string name="advanced_keyboard_settings_title">"Қосымша параметрлер"</string>
     <string name="adb_enable_root">Root құқығымен түзету</string>

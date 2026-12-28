@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"verstek"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"verstek"</item>
-        <item>son</item>
-        <item>ma</item>
-        <item>di</item>
-        <item>wo</item>
-        <item>do</item>
-        <item>vr</item>
-        <item>sa</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"verstek"</item>
-        <item>metrieke</item>
-        <item>VSA-stelsel</item>
-        <item>VK-stelsel</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nie gespesifiseer nie"</item>
-        <item>"Neutraal"</item>
-        <item>"Vroulik"</item>
-        <item>"Manlik"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">Ekstras</string>
     <string name="advanced_keyboard_settings_title">"Gevorderde instellings"</string>
     <string name="adb_enable_root">Gewortelde ontfouting</string>

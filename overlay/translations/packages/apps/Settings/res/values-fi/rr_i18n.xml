@@ -8,39 +8,6 @@
         <item>5 Mbit/s</item>
         <item>15 Mbit/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"oletus"</item>
-        <item>celsius</item>
-        <item>fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"oletus"</item>
-        <item>su</item>
-        <item>ma</item>
-        <item>ti</item>
-        <item>ke</item>
-        <item>to</item>
-        <item>pe</item>
-        <item>la</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"oletus"</item>
-        <item>metrinen</item>
-        <item>USA-järjestelmä</item>
-        <item>UK-järjestelmä</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Ei määritetty"</item>
-        <item>"Neutraali"</item>
-        <item>"Feminiini"</item>
-        <item>"Maskuliini"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="high_touch_polling_rate_title">Suuri kosketusnäytön päivitysnopeus</string>
     <string name="high_touch_polling_rate_summary">Lisää kosketusnäytön päivitysnopeutta</string>
     <string name="tethering_allow_vpn_upstreams_title">Käytä VPN:ää yhdistetyille laitteille</string>

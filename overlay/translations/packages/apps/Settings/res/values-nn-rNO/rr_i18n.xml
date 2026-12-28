@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string-array name="terms_of_address">
-        <item>Ikkje spesifisert</item>
-        <item>Kjønnsnøytral</item>
-        <item>Hokjønn</item>
-        <item>Hankjønn</item>
-    </string-array>
     <string name="face_enrolling_close_to_continue">Brett saman telefonen medan du set han opp</string>
     <string name="face_enrolling_close_to_continue_description">Telefonen må vera samanbretta når du set opp eller brukar ansiktsopplåsing</string>
     <string name="face_enrolling_do_it_later">Gjer det seinare</string>

@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string-array name="terms_of_address">
-        <item>No specificât</item>
-        <item>Neutri</item>
-        <item>Feminin</item>
-        <item>Maschîl</item>
-    </string-array>
     <string name="face_enrolling_do_it_later">Fasilu plui indenant</string>
     <string name="preview_pager_home_title">Schermade di inizi</string>
     <string name="preview_pager_message_title">Messaç</string>

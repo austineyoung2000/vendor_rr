@@ -8,39 +8,6 @@
         <item>5 Mb/sn</item>
         <item>15 Mb/sn</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"varsayılan"</item>
-        <item>Santigrat</item>
-        <item>Fahrenhayt</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"varsayılan"</item>
-        <item>Paz</item>
-        <item>Pzt</item>
-        <item>Sal</item>
-        <item>Çar</item>
-        <item>Per</item>
-        <item>Cum</item>
-        <item>Cmt</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"varsayılan"</item>
-        <item>Metrik</item>
-        <item>ABD sistemi</item>
-        <item>İngiltere sistemi</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Belirtilmedi"</item>
-        <item>"Normal"</item>
-        <item>"Kadın"</item>
-        <item>"Erkek"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>Fr</item>
-        <item>Es</item>
-        <item>İt</item>
-        <item>De</item>
-    </string-array>
     <string name="face_enrolling_close_to_continue">Kurulum sırasında telefonu katlayın</string>
     <string name="face_enrolling_close_to_continue_description">Yüz Kilidi\'ni kurmak veya kullanmak için telefonun katlanmış olması gerekir</string>
     <string name="face_enrolling_do_it_later">"Daha sonra yap"</string>

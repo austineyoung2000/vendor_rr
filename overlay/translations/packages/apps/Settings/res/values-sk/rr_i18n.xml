@@ -8,39 +8,6 @@
         <item>5 Mb/s</item>
         <item>15 Mb/s</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"predvolené"</item>
-        <item>Celzius</item>
-        <item>Fahrenheit</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"predvolené"</item>
-        <item>ne</item>
-        <item>po</item>
-        <item>ut</item>
-        <item>st</item>
-        <item>št</item>
-        <item>pi</item>
-        <item>so</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"predvolené"</item>
-        <item>metrický</item>
-        <item>americký systém</item>
-        <item>britský systém</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"Nešpecifikované"</item>
-        <item>"Neutrálne"</item>
-        <item>"Ženský rod"</item>
-        <item>"Mužský rod"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="show_dev_countdown_cm">{count, plural, =1 {Už ste o # krok od povolenia nastavení pre vývojárov.} one {Už ste o # krok od povolenia nastavení pre vývojárov.} few {Už ste o # kroky od povolenia nastavení pre vývojárov.} other {Už ste o # krokov od povolenia nastavení pre vývojárov.} }</string>
     <string name="high_touch_polling_rate_title">Vysoká frekvencia dotykového snímania</string>
     <string name="high_touch_polling_rate_summary">Zvýšiť frekvenciu snímania dotykovej obrazovky</string>

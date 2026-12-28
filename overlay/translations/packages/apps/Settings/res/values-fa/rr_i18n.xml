@@ -8,39 +8,6 @@
         <item>۵ مگابیت بر ثانیه</item>
         <item>۱۵ مگابیت بر ثانیه</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"پیش‌فرض"</item>
-        <item>سلسیوس</item>
-        <item>فارنهایت</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"پیش‌فرض"</item>
-        <item>یک‌شنبه</item>
-        <item>دوشنبه</item>
-        <item>سه‌شنبه</item>
-        <item>چهارشنبه</item>
-        <item>پنج‌شنبه</item>
-        <item>جمعه</item>
-        <item>شنبه</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"پیش‌فرض"</item>
-        <item>متریک</item>
-        <item>سیستم آمریکا</item>
-        <item>سیستم انگلیس</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"نامشخص"</item>
-        <item>"عادی"</item>
-        <item>"مؤنث"</item>
-        <item>"مذکر"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>فرانسوی</item>
-        <item>اسپانیایی</item>
-        <item>ایتالیایی</item>
-        <item>آلمانی</item>
-    </string-array>
     <string name="status_iccid">ICCID</string>
     <string name="testing_sim_toolkit">ابزار SIM</string>
     <string name="accessibility_screen_magnification_keyboard_summary"><![CDATA[ <b>برای بزرگ‌نمایی:</b><br/> {0,number,integer}. از میان‌بر استفاده کنید یا <xliff:g id="meta">%1$s</xliff:g> + <xliff:g id="alt">%2$s</xliff:g> + M را فشار دهید تا بزرگ‌نمایی شروع شود<br/> {1,number,integer}. برای حرکت در صفحه، <xliff:g id="meta">%1$s</xliff:g> + <xliff:g id="alt">%2$s</xliff:g> + کلیدهای جهت‌نما را فشار دهید<br/> {2,number,integer}. برای تنظیم بزرگ‌نمایی، <xliff:g id="meta">%1$s</xliff:g> + <xliff:g id="alt">%2$s</xliff:g> و «+» یا «-» را فشار دهید<br/> {3,number,integer}. از میان‌بر استفاده کنید یا <xliff:g id="meta">%1$s</xliff:g> + <xliff:g id="alt">%2$s</xliff:g> + M را فشار دهید تا بزرگ‌نمایی متوقف شود ]]></string>

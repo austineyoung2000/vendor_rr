@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"డిఫాల్ట్"</item>
-        <item>సెల్సియస్</item>
-        <item>ఫారెన్‌హీట్</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"డిఫాల్ట్"</item>
-        <item>ఆది</item>
-        <item>సోమ</item>
-        <item>మంగళ</item>
-        <item>బుధ</item>
-        <item>గురు</item>
-        <item>శుక్ర</item>
-        <item>శని</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"డిఫాల్ట్"</item>
-        <item>మెట్రిక్</item>
-        <item>US సిస్టమ్</item>
-        <item>UK సిస్టమ్</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"పేర్కొనబడలేదు"</item>
-        <item>"న్యూట్రల్"</item>
-        <item>"స్త్రీ"</item>
-        <item>"పురుషుడు"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">అధికమైనవి</string>
     <string name="advanced_keyboard_settings_title">"అడ్వాన్స్‌డ్ సెట్టింగ్స్"</string>
     <string name="adb_enable_root">రూటెడ్ డీబగ్గింగ్</string>

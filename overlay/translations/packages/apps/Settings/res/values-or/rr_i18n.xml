@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"ଡିଫଲ୍ଟ"</item>
-        <item>ସେଲସିୟସ</item>
-        <item>ଫାରେନହାଇଟ</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"ଡିଫଲ୍ଟ"</item>
-        <item>ରବି</item>
-        <item>ସୋମ</item>
-        <item>ମଙ୍ଗଳ</item>
-        <item>ବୁଧ</item>
-        <item>ଗୁରୁ</item>
-        <item>ଶୁକ୍ର</item>
-        <item>ଶନି</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"ଡିଫଲ୍ଟ"</item>
-        <item>ମେଟ୍ରିକ</item>
-        <item>US ସିଷ୍ଟମ</item>
-        <item>UK ସିଷ୍ଟମ</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"ନିର୍ଦ୍ଦିଷ୍ଟ କରାଯାଇନାହିଁ"</item>
-        <item>"ନ୍ୟୁଟ୍ରାଲ୍"</item>
-        <item>"ସ୍ତ୍ରୀଲିଙ୍ଗ"</item>
-        <item>"ପୁଲିଙ୍ଗ"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">ବୃହତ୍ତର</string>
     <string name="advanced_keyboard_settings_title">"ଉନ୍ନତ ସେଟିଂସ୍"</string>
     <string name="adb_enable_root">ରୁଟେଡ ଡିବଗିଂ</string>

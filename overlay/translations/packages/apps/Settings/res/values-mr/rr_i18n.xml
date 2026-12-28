@@ -8,39 +8,6 @@
         <item>5Mbps</item>
         <item>15Mbps</item>
     </string-array>
-    <string-array name="temperature_units">
-        <item>"डीफॉल्ट"</item>
-        <item>सेल्सिअस</item>
-        <item>फॅरेनहाइट</item>
-    </string-array>
-    <string-array name="first_day_of_week">
-        <item>"डीफॉल्ट"</item>
-        <item>रवि</item>
-        <item>सोम</item>
-        <item>मंगळ</item>
-        <item>बुध</item>
-        <item>गुरु</item>
-        <item>शुक्र</item>
-        <item>शनि</item>
-    </string-array>
-    <string-array name="measurement_system">
-        <item>"डीफॉल्ट"</item>
-        <item>मेट्रिक</item>
-        <item>US प्रणाली</item>
-        <item>UK प्रणाली</item>
-    </string-array>
-    <string-array name="terms_of_address">
-        <item>"नमूद केलेले नाही"</item>
-        <item>"तटस्थ"</item>
-        <item>"स्त्रीलिंग"</item>
-        <item>"पुल्लिंग"</item>
-    </string-array>
-    <string-array name="terms_of_address_supported_languages">
-        <item>fr</item>
-        <item>es</item>
-        <item>it</item>
-        <item>de</item>
-    </string-array>
     <string name="keyboard_extras_title">अधिक</string>
     <string name="advanced_keyboard_settings_title">"प्रगत सेटिंग्ज"</string>
     <string name="adb_enable_root">रूटेड डीबगिंग</string>
