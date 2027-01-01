@@ -1,6 +1,11 @@
 # Allow vendor/extra to override any property by setting it first
 $(call inherit-product-if-exists, vendor/extra/product.mk)
 
+# Pixel Essentials checks the final RR product, device and manufacturer.
+ifneq ($(TARGET_PRODUCT),lineage_NX809J)
+$(call inherit-product-if-exists, vendor/pixel-essentials/product.mk)
+endif
+
 # Exclude repos from bp scanning
 PRODUCT_SOURCE_ROOT_DIRS += -kernel/platform
 PRODUCT_SOURCE_ROOT_DIRS += -prebuilts/misc/protobuf_vendorcompat
@@ -79,6 +84,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.ota.allow_downgrade=true
 endif
 endif
+
+# Select the Clear Calling policy after product inheritance.
+PRODUCT_PACKAGES += RRClearCallingPolicy
 
 # Lineage-specific broadcast actions whitelist
 PRODUCT_COPY_FILES += \

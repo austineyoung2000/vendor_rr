@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Pixel Clear Calling needs a Tensor DSP. dcservice stays for Pixel Buds. -->
+    <component-override package="com.google.android.apps.pixel.dcservice">
+        <component class=".feature.audio.settings.CcaSettingsActivity" enabled="false" />
+    </component-override>
+</config>
